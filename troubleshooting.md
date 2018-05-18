@@ -46,5 +46,5 @@ https://stackoverflow.com/questions/2168832/expression-language-in-jsp-not-worki
 8. #### Проблемы с русской кодировкой в представлении
 #### solution: 
 https://github.com/George912/bookmark_manager/wiki/troubleshooting/_edit
-
++ установить в Settings->Editor->File Encodings: Global Encoding, Project Encoding, Default Encoding for properties files в UTF-8
 ***
