@@ -42,3 +42,9 @@ https://stackoverflow.com/questions/2168832/expression-language-in-jsp-not-worki
 Книга 656
 
 ***
+
+8. #### Проблемы с русской кодировкой в представлении
+#### solution: 
+https://github.com/George912/bookmark_manager/wiki/troubleshooting/_edit
+
+***
