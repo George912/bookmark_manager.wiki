@@ -39,5 +39,6 @@ https://stackoverflow.com/questions/2168832/expression-language-in-jsp-not-worki
 
 7. #### javax.el.PropertyNotFoundException: Property 'propertyName' not found
 #### solution: 
+Книга 656
 
 ***
