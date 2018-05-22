@@ -1,4 +1,12 @@
-* <b>debug configuration:</b><br/>
+<b>debug configuration:</b><br/>
 https://stackoverflow.com/questions/40703688/how-to-run-tomcat7-maven-plugin-in-debug-mode-with-intellij-idea
-* <b>get favicon.ico from a website</b><br/>
+
+***
+
+<b>get favicon.ico from a website</b><br/>
 https://stackoverflow.com/questions/11090508/how-to-get-favicon-ico-from-a-website-using-java
+
+***
+
+<b>convert file to inputstream</b><br/>
+http://www.baeldung.com/convert-file-to-input-stream
