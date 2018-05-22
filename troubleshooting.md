@@ -47,4 +47,11 @@ https://stackoverflow.com/questions/2168832/expression-language-in-jsp-not-worki
 #### solution: 
 https://github.com/George912/bookmark_manager/wiki/troubleshooting/_edit
 + установить в Settings->Editor->File Encodings: Global Encoding, Project Encoding, Default Encoding for properties files в UTF-8
+
+***
+
+9. #### java.io.FileNotFoundException: class path resource <file> cannot be resolved to absolute file path because it does not reside in the file system: jar:file:<file>
+#### solution: 
+https://stackoverflow.com/questions/14876836/file-inside-jar-is-not-visible-for-spring 
+
 ***
