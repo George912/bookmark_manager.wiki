@@ -10,3 +10,7 @@ https://stackoverflow.com/questions/11090508/how-to-get-favicon-ico-from-a-websi
 
 <b>convert file to inputstream</b><br/>
 http://www.baeldung.com/convert-file-to-input-stream
+
+***
+<b>Reading and writing ICO images in Java</b>
+http://zetcode.com/articles/javaico/
