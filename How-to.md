@@ -14,3 +14,5 @@ http://www.baeldung.com/convert-file-to-input-stream
 ***
 <b>Reading and writing ICO images in Java</b>
 http://zetcode.com/articles/javaico/
+
+***
