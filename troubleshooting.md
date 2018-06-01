@@ -40,6 +40,7 @@ https://stackoverflow.com/questions/2168832/expression-language-in-jsp-not-worki
 7. #### javax.el.PropertyNotFoundException: Property 'propertyName' not found
 #### solution: 
 Книга 656
+Переменная, объявленная в тэге <spring:message/> имела такое же имя, как атрибут Model
 
 ***
 
