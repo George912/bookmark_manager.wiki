@@ -12,7 +12,11 @@ https://stackoverflow.com/questions/11090508/how-to-get-favicon-ico-from-a-websi
 http://www.baeldung.com/convert-file-to-input-stream
 
 ***
-<b>Reading and writing ICO images in Java</b>
+<b>Reading and writing ICO images in Java</b><br/>
 http://zetcode.com/articles/javaico/
+
+***
+**Hibernate Delete object by id**<br/>
+https://stackoverflow.com/questions/9477473/hibernate-delete-object-by-id?rq=1
 
 ***
