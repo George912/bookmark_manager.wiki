@@ -20,3 +20,9 @@ http://zetcode.com/articles/javaico/
 https://stackoverflow.com/questions/9477473/hibernate-delete-object-by-id?rq=1
 
 ***
+
+**How create executable war with maven**<br/>
+<ul>
+<li>http://tomcat.apache.org/maven-plugin-2.2/executable-war-jar.html</li>
+<li>https://issues.apache.org/jira/browse/MTOMCAT-263</li>
+</ul>
