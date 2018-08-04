@@ -56,3 +56,7 @@ https://github.com/George912/bookmark_manager/wiki/troubleshooting/_edit
 https://stackoverflow.com/questions/14876836/file-inside-jar-is-not-visible-for-spring 
 
 ***
+
+10. #### javax.naming.NoInitialContextException: Need to specify class name in environment or system property, or as an applet parameter, or in an application resource file.
+#### solution: 
+https://stackoverflow.com/questions/1525385/noinitialcontextexception-error 
