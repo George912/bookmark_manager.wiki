@@ -26,3 +26,8 @@ https://stackoverflow.com/questions/9477473/hibernate-delete-object-by-id?rq=1
 <li>http://tomcat.apache.org/maven-plugin-2.2/executable-war-jar.html</li>
 <li>https://issues.apache.org/jira/browse/MTOMCAT-263</li>
 </ul>
+
+***
+
+###Passing command line arguments from Maven as properties in pom.xml
+https://stackoverflow.com/questions/7513319/passing-command-line-arguments-from-maven-as-properties-in-pom-xml
