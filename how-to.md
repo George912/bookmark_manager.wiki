@@ -29,12 +29,12 @@ https://stackoverflow.com/questions/9477473/hibernate-delete-object-by-id?rq=1
 
 ***
 
-**Passing command line arguments from Maven as properties in pom.xml
+### Passing command line arguments from Maven as properties in pom.xml
 https://stackoverflow.com/questions/7513319/passing-command-line-arguments-from-maven-as-properties-in-pom-xml
 
 ***
 
-**How to use Maven assembly plugin with multi module maven project
+### How to use Maven assembly plugin with multi module maven project
 * https://stackoverflow.com/questions/24072384/how-to-use-maven-assembly-plugin-with-multi-module-maven-project
 * https://maven.apache.org/plugins/maven-assembly-plugin/examples/multimodule/module-binary-inclusion-simple.html
 * https://maven.apache.org/plugins/maven-assembly-plugin/single-mojo.html
