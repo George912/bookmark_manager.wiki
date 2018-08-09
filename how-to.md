@@ -40,3 +40,4 @@ https://stackoverflow.com/questions/7513319/passing-command-line-arguments-from-
 * https://stackoverflow.com/questions/24072384/how-to-use-maven-assembly-plugin-with-multi-module-maven-project
 * https://maven.apache.org/plugins/maven-assembly-plugin/examples/multimodule/module-binary-inclusion-simple.html
 * https://maven.apache.org/plugins/maven-assembly-plugin/single-mojo.html
+* https://devopsnet.com/2011/05/09/changing-a-filename-using-the-maven-assembly-plugin/
