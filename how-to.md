@@ -44,4 +44,5 @@ https://stackoverflow.com/questions/7513319/passing-command-line-arguments-from-
 
 ***
 ### Creating a Custom Login Form
-https://docs.spring.io/spring-security/site/docs/current/guides/html5/form-javaconfig.html
+* https://docs.spring.io/spring-security/site/docs/current/guides/html5/form-javaconfig.html
+* https://www.mkyong.com/spring-security/spring-security-form-login-example/
