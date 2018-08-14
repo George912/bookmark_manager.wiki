@@ -41,3 +41,7 @@ https://stackoverflow.com/questions/7513319/passing-command-line-arguments-from-
 * https://maven.apache.org/plugins/maven-assembly-plugin/examples/multimodule/module-binary-inclusion-simple.html
 * https://maven.apache.org/plugins/maven-assembly-plugin/single-mojo.html
 * https://devopsnet.com/2011/05/09/changing-a-filename-using-the-maven-assembly-plugin/
+
+***
+### Creating a Custom Login Form
+https://docs.spring.io/spring-security/site/docs/current/guides/html5/form-javaconfig.html
