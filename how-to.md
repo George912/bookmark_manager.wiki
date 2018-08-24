@@ -43,6 +43,12 @@ https://stackoverflow.com/questions/7513319/passing-command-line-arguments-from-
 * https://devopsnet.com/2011/05/09/changing-a-filename-using-the-maven-assembly-plugin/
 
 ***
+
 ### Creating a Custom Login Form
 * https://docs.spring.io/spring-security/site/docs/current/guides/html5/form-javaconfig.html
 * https://www.mkyong.com/spring-security/spring-security-form-login-example/
+
+***
+
+### Registration and Login Example with Spring MVC, Spring Security, Spring Data JPA, XML Configuration, Maven, JSP and MySQL
+https://hellokoding.com/registration-and-login-example-with-spring-xml-configuration-maven-jsp-and-mysql/
