@@ -52,3 +52,8 @@ https://stackoverflow.com/questions/7513319/passing-command-line-arguments-from-
 
 ### Registration and Login Example with Spring MVC, Spring Security, Spring Data JPA, XML Configuration, Maven, JSP and MySQL
 https://hellokoding.com/registration-and-login-example-with-spring-xml-configuration-maven-jsp-and-mysql/
+
+***
+
+### Using bootstrap
+1. https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/basic_app_embedded_tomcat/basic_app-tomcat-embedded.html
