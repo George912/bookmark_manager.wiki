@@ -58,3 +58,7 @@ https://hellokoding.com/registration-and-login-example-with-spring-xml-configura
 ### Using bootstrap
 1. https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/basic_app_embedded_tomcat/basic_app-tomcat-embedded.html
 2. https://www.mkyong.com/spring-mvc/spring-mvc-how-to-include-js-or-css-files-in-a-jsp-page/
+
+***
+### Manage JavaScript and CSS with Apache Tiles
+https://stackoverflow.com/questions/23706560/manage-javascript-and-css-with-apache-tiles/23915602
