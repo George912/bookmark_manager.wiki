@@ -60,5 +60,11 @@ https://hellokoding.com/registration-and-login-example-with-spring-xml-configura
 2. https://www.mkyong.com/spring-mvc/spring-mvc-how-to-include-js-or-css-files-in-a-jsp-page/
 
 ***
+
 ### Manage JavaScript and CSS with Apache Tiles
 https://stackoverflow.com/questions/23706560/manage-javascript-and-css-with-apache-tiles/23915602
+
+***
+
+### The pagination of the table
+https://datatables.net/examples/styling/bootstrap
