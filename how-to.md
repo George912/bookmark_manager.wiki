@@ -70,3 +70,7 @@ https://stackoverflow.com/questions/23706560/manage-javascript-and-css-with-apac
 1. https://datatables.net/examples/styling/bootstrap
 2. https://www.opencodez.com/java/datatable-with-spring-boot.htm
 3. https://github.com/pavansolapure/opencodez-samples/tree/master/spring-boot-datatable
+
+***
+### Java 8 Stream sorted() Example
+https://www.concretepage.com/java/jdk-8/java-8-stream-sorted-example
