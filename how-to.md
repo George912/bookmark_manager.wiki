@@ -78,3 +78,4 @@ https://www.concretepage.com/java/jdk-8/java-8-stream-sorted-example
 ***
 ### Spring Data (Part 5): Paging and Sorting
 https://dzone.com/articles/spring-data-part-5-paging-and-sorting
+https://www.petrikainulainen.net/programming/spring-framework/spring-data-jpa-tutorial-part-five-querydsl/
