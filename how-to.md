@@ -74,3 +74,7 @@ https://stackoverflow.com/questions/23706560/manage-javascript-and-css-with-apac
 ***
 ### Java 8 Stream sorted() Example
 https://www.concretepage.com/java/jdk-8/java-8-stream-sorted-example
+
+***
+### Spring Data (Part 5): Paging and Sorting
+https://dzone.com/articles/spring-data-part-5-paging-and-sorting
